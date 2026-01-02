@@ -1,0 +1,31 @@
+name: cresst-etl
+channels:
+  - conda-forge
+dependencies:
+  - python==3.11
+  - numpy
+  - proj
+  - gdal
+  - libgdal
+  - pyproj
+  - pyarrow
+  - pyhdf
+  - copernicusmarine
+  - cfgrib
+  - pip
+  - pip:
+    - geopandas
+    - bcpandas
+    - pyodbc
+    - SQLAlchemy
+    - pycmap
+    - schedule
+    - databricks-sql-connector
+    - xarray
+    - pandera
+    - ipython
+    - jupyterlab
+    - notebook
+    - dropbox
+    - cdsapi>=0.7.7
+    - tqdm

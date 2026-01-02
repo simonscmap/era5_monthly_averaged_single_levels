@@ -1,0 +1,23 @@
+# secrets
+.env
+credentials.py
+
+# outputs
+output/
+data/
+figs/
+archive/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
